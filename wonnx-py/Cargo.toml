@@ -15,7 +15,7 @@ homepage = "https://github.com/webonnx/wonnx"
 
 [dependencies]
 wonnx = { version = "^0.5.1" }
-protobuf = { version = "2.27.1", features = ["with-bytes"] }
+protobuf = { version = "3.7.2", features = ["with-bytes"] }
 pyo3 = { version = "0.18.1", features = ["abi3-py37"] }
 pollster = "0.3.0"
 env_logger = "0.10.0"
